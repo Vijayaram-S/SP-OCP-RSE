@@ -1,0 +1,66 @@
+{
+ "coef_bound": 0.2,
+ "clean_fidelity": 0.9979565923585411,
+ "mc_mean": 0.97779090224641,
+ "mc_std": 0.012932153014469,
+ "mc_min": 0.8889909282852483,
+ "max_abs_control": 0.9436249714954038,
+ "rms": [
+  0.22919735020508525,
+  0.467607758139876,
+  0.41829364947746145,
+  0.348060324826249
+ ],
+ "log": [
+  {
+   "restart": 1,
+   "clean_infidelity": 0.004443499378335325,
+   "nit": 523
+  },
+  {
+   "restart": 2,
+   "clean_infidelity": 0.0020999199755264986,
+   "nit": 50
+  },
+  {
+   "restart": 3,
+   "clean_infidelity": 0.002185544975911835,
+   "nit": 855
+  },
+  {
+   "restart": 4,
+   "clean_infidelity": 0.0030724259058031445,
+   "nit": 676
+  },
+  {
+   "restart": 5,
+   "clean_infidelity": 0.002354359167754505,
+   "nit": 525
+  },
+  {
+   "restart": 6,
+   "clean_infidelity": 0.0029392981486190406,
+   "nit": 362
+  },
+  {
+   "restart": 7,
+   "clean_infidelity": 0.0020434076414589386,
+   "nit": 269
+  },
+  {
+   "restart": 8,
+   "clean_infidelity": 0.0035293729970184984,
+   "nit": 224
+  },
+  {
+   "restart": 9,
+   "clean_infidelity": 0.004250644260607173,
+   "nit": 262
+  },
+  {
+   "restart": 10,
+   "clean_infidelity": 0.0036705950001868493,
+   "nit": 527
+  }
+ ]
+}
